@@ -2,22 +2,6 @@
 
 Real-time emergency detection, AI triage, and coordinated response for hospitality venues.
 
-## Quick Start
-
-```bash
-# 1. Install all dependencies
-npm install && cd backend && npm install && cd ../frontend && npm install && cd ..
-
-# 2. Set your Gemini API key
-#    Edit backend/.env and replace your_key_here with a valid key
-
-# 3. Run the app
-npm run dev
-```
-
-- **Frontend:** http://localhost:5173
-- **Backend API:** http://localhost:3001
-
 ## Tech Stack
 
 | Layer | Technology |

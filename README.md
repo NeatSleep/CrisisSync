@@ -1,4 +1,4 @@
-# 🚨 CrisisSync — AI-Powered Hotel Crisis Coordination
+# CrisisSync — AI-Powered Hotel Crisis Coordination
 
 Real-time emergency detection, AI triage, and coordinated response for hospitality venues.
 
